@@ -1,4 +1,4 @@
-{% set version = "1.9.6" %}
+{% set version = "1.9.7" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/sparklyr_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/sparklyr/sparklyr_{{ version }}.tar.gz
-  sha256: 8f48faec61212752159c64934b0e043711099e60d3226d238b57957cff04ae12
+  sha256: 74f9cd819c26c2518ddc1465b6231902504299b98589dee8be07207a771a98d2
 
 build:
   number: 0
