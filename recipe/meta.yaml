@@ -3,7 +3,7 @@
 
 package:
   name: r-sparklyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 74f9cd819c26c2518ddc1465b6231902504299b98589dee8be07207a771a98d2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
